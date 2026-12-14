@@ -1,0 +1,6 @@
+{
+  "name": "Portal Akses SIPK Polri",
+  "description": "Aplikasi perintah akses portal sipk.polri.go.id dengan daftar NRP personel, salin kredensial cepat, dan edit password.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
